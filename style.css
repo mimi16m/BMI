@@ -1,0 +1,29 @@
+body {
+    display:block;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    background-color: rgb(167, 225, 248);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#calculateBMI {
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    align-items: center;
+}
+
+#result {
+    width: 200px;
+    height: 50px;
+    display: inline-block;
+    background-color: rgb(255, 127, 227);
+    align-items: center;
+    margin: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+}
